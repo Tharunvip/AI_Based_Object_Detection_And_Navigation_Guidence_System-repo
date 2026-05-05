@@ -1,0 +1,9 @@
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+pyttsx3>=2.90
+numpy>=1.24.0
+vosk>=0.3.45
+sounddevice>=0.4.6
+gTTS>=2.4.0
+playsound==1.2.2
+geocoder>=1.38.1
